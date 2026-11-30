@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-29T22:59:48.662559+00:00",
-  "updated_at_msk": "01:59 МСК",
+  "updated_at": "2026-11-30T01:05:26.787178+00:00",
+  "updated_at_msk": "04:05 МСК",
   "timezone": "Europe/Moscow (МСК, UTC+3)",
   "is_paused": false,
   "next_publication": {
@@ -19,7 +19,7 @@
   "analytics": {
     "start_date": "2026-10-21",
     "total_reactions": 3312,
-    "total_views": 51473,
+    "total_views": 51477,
     "total_growth": 55,
     "threads": {
       "username": "dremin",
@@ -30,7 +30,7 @@
       "likes": 2902,
       "replies": 155,
       "reposts": 22,
-      "views": 29884
+      "views": 29888
     },
     "twitter": {
       "username": "m_dremin",
@@ -47,7 +47,7 @@
       "likes": 3084,
       "replies": 203,
       "reposts": 25,
-      "views": 51473,
+      "views": 51477,
       "published_photos": 910,
       "total_archive_photos": 1940
     }
@@ -357,12 +357,12 @@
       "tg_url": "https://t.me/dremin_live/3392",
       "metrics": {
         "likes": 1,
-        "views": 8,
+        "views": 9,
         "replies": 0,
         "reposts": 0,
         "threads": {
           "likes": 1,
-          "views": 8,
+          "views": 9,
           "replies": 0,
           "reposts": 0
         },
@@ -393,12 +393,12 @@
       "tg_url": "https://t.me/dremin_live/3391",
       "metrics": {
         "likes": 0,
-        "views": 4,
+        "views": 5,
         "replies": 0,
         "reposts": 0,
         "threads": {
           "likes": 0,
-          "views": 4,
+          "views": 5,
           "replies": 0,
           "reposts": 0
         },
@@ -429,12 +429,12 @@
       "tg_url": "https://t.me/dremin_live/3390",
       "metrics": {
         "likes": 3,
-        "views": 41,
+        "views": 42,
         "replies": 0,
         "reposts": 0,
         "threads": {
           "likes": 3,
-          "views": 41,
+          "views": 42,
           "replies": 0,
           "reposts": 0
         },
@@ -465,12 +465,12 @@
       "tg_url": "https://t.me/dremin_live/3389",
       "metrics": {
         "likes": 2,
-        "views": 13,
+        "views": 14,
         "replies": 0,
         "reposts": 0,
         "threads": {
           "likes": 2,
-          "views": 13,
+          "views": 14,
           "replies": 0,
           "reposts": 0
         },
@@ -685,8 +685,8 @@
       "twitter_url": "https://x.com/m_dremin/status/2126706999303737466",
       "tg_url": "https://t.me/dremin_live/3371",
       "metrics": {
-        "likes": 15,
-        "views": 184,
+        "likes": 16,
+        "views": 187,
         "replies": 3,
         "reposts": 0,
         "threads": {
@@ -696,8 +696,8 @@
           "reposts": 0
         },
         "twitter": {
-          "likes": 7,
-          "views": 99,
+          "likes": 8,
+          "views": 102,
           "replies": 2,
           "reposts": 0
         }
@@ -725,7 +725,7 @@
       "tg_url": "https://t.me/dremin_live/3362",
       "metrics": {
         "likes": 5,
-        "views": 171,
+        "views": 172,
         "replies": 2,
         "reposts": 0,
         "threads": {
@@ -736,7 +736,7 @@
         },
         "twitter": {
           "likes": 1,
-          "views": 61,
+          "views": 62,
           "replies": 2,
           "reposts": 0
         }
@@ -764,7 +764,7 @@
       "tg_url": "https://t.me/dremin_live/3352",
       "metrics": {
         "likes": 7,
-        "views": 105,
+        "views": 106,
         "replies": 1,
         "reposts": 0,
         "threads": {
@@ -775,7 +775,7 @@
         },
         "twitter": {
           "likes": 5,
-          "views": 81,
+          "views": 82,
           "replies": 1,
           "reposts": 0
         }
@@ -876,7 +876,7 @@
       "tg_url": "https://t.me/dremin_live/3339",
       "metrics": {
         "likes": 6,
-        "views": 134,
+        "views": 135,
         "replies": 2,
         "reposts": 0,
         "threads": {
@@ -887,7 +887,7 @@
         },
         "twitter": {
           "likes": 1,
-          "views": 76,
+          "views": 77,
           "replies": 2,
           "reposts": 0
         }
