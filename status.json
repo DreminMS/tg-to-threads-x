@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-03T11:56:01.061170+00:00",
-  "updated_at_msk": "14:56 МСК",
+  "updated_at": "2026-12-03T12:15:11.533012+00:00",
+  "updated_at_msk": "15:15 МСК",
   "timezone": "Europe/Moscow (МСК, UTC+3)",
   "is_paused": false,
   "next_publication": {
@@ -582,7 +582,7 @@
       "tg_url": "https://t.me/dremin_live/3439",
       "metrics": {
         "likes": 3,
-        "views": 58,
+        "views": 59,
         "replies": 2,
         "reposts": 0,
         "threads": {
@@ -593,7 +593,7 @@
         },
         "twitter": {
           "likes": 1,
-          "views": 32,
+          "views": 33,
           "replies": 2,
           "reposts": 0
         }
@@ -621,7 +621,7 @@
       "tg_url": "https://t.me/dremin_live/3433",
       "metrics": {
         "likes": 1,
-        "views": 64,
+        "views": 65,
         "replies": 2,
         "reposts": 0,
         "threads": {
@@ -632,7 +632,7 @@
         },
         "twitter": {
           "likes": 0,
-          "views": 24,
+          "views": 25,
           "replies": 2,
           "reposts": 0
         }
@@ -660,7 +660,7 @@
       "tg_url": "https://t.me/dremin_live/3419",
       "metrics": {
         "likes": 4,
-        "views": 111,
+        "views": 112,
         "replies": 3,
         "reposts": 0,
         "threads": {
@@ -671,7 +671,7 @@
         },
         "twitter": {
           "likes": 1,
-          "views": 39,
+          "views": 40,
           "replies": 2,
           "reposts": 0
         }
@@ -699,7 +699,7 @@
       "tg_url": "https://t.me/dremin_live/3410",
       "metrics": {
         "likes": 3,
-        "views": 77,
+        "views": 78,
         "replies": 2,
         "reposts": 0,
         "threads": {
@@ -710,7 +710,7 @@
         },
         "twitter": {
           "likes": 3,
-          "views": 63,
+          "views": 64,
           "replies": 2,
           "reposts": 0
         }
@@ -812,7 +812,7 @@
       "tg_url": "https://t.me/dremin_live/3393",
       "metrics": {
         "likes": 2,
-        "views": 88,
+        "views": 89,
         "replies": 2,
         "reposts": 0,
         "threads": {
@@ -823,7 +823,7 @@
         },
         "twitter": {
           "likes": 1,
-          "views": 41,
+          "views": 42,
           "replies": 2,
           "reposts": 0
         }
