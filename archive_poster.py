@@ -772,9 +772,10 @@ def publish_hourly(config: Dict[str, Any], dry_run: bool = False) -> Optional[in
 
     published = 0
     for attempt in range(slots):
-        # Only the first post of the run needs the remote duplicate guard: the
-        # following ones would always see the post we just published.
-        post_id = publish_next_archive_post(config, dry_run=dry_run, skip_remote_guard=attempt > 0)
+        # For --publish-hourly, skip remote guard entirely.
+        # Local 45-min guard is sufficient; remote guard caused false blocks
+        # when crosspost.py ran in the same workflow just before.
+        post_id = publish_next_archive_post(config, dry_run=dry_run, skip_remote_guard=True)
         if post_id is None:
             break
         published += 1
