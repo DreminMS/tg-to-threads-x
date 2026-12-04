@@ -74,11 +74,6 @@ jobs:
           pip install -r requirements.txt
           playwright install chromium --with-deps
 
-      - name: Check and Publish New Telegram Posts
-        if: ${{ inputs.action != 'skip' && inputs.action != 'delete' && inputs.action != 'pause' && inputs.action != 'resume' }}
-        run: |
-          python crosspost.py --once
-
       - name: Publish Next Archive Post
         if: ${{ inputs.action != 'skip' && inputs.action != 'delete' && inputs.action != 'pause' && inputs.action != 'resume' }}
         run: |
@@ -87,6 +82,11 @@ jobs:
           else
             python archive_poster.py --publish-hourly
           fi
+
+      - name: Check and Publish New Telegram Posts
+        if: ${{ inputs.action != 'skip' && inputs.action != 'delete' && inputs.action != 'pause' && inputs.action != 'resume' }}
+        run: |
+          python crosspost.py --once
 
       - name: Commit and push queue state
         run: |
