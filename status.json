@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-07T20:31:33.351354+00:00",
-  "updated_at_msk": "23:31 МСК",
+  "updated_at": "2026-12-07T23:24:25.044798+00:00",
+  "updated_at_msk": "02:24 МСК",
   "timezone": "Europe/Moscow (МСК, UTC+3)",
   "is_paused": false,
   "next_publication": {
     "iso": "2026-12-08T10:00:00+03:00",
     "time_msk": "10:00 МСК",
-    "full_label": "Завтра в 10:00 МСК",
+    "full_label": "Сегодня в 10:00 МСК",
     "short_label": "~10:00 МСК"
   },
   "published": 279,
@@ -18,36 +18,36 @@
   "days_left": 40.0,
   "analytics": {
     "start_date": "2026-10-21",
-    "total_reactions": 3342,
-    "total_views": 52430,
-    "total_growth": 59,
+    "total_reactions": 3351,
+    "total_views": 52576,
+    "total_growth": 60,
     "threads": {
       "username": "dremin",
       "url": "https://www.threads.net/@dremin",
       "followers": 1296,
       "baseline": 1235,
       "growth": 61,
-      "likes": 2930,
+      "likes": 2939,
       "replies": 155,
       "reposts": 22,
-      "views": 30841
+      "views": 30987
     },
     "twitter": {
       "username": "m_dremin",
       "url": "https://x.com/m_dremin",
-      "followers": 524,
+      "followers": 525,
       "baseline": 526,
-      "growth": -2,
+      "growth": -1,
       "likes": 182,
       "replies": 50,
       "retweets": 3,
       "views": 21589
     },
     "totals": {
-      "likes": 3112,
+      "likes": 3121,
       "replies": 205,
       "reposts": 25,
-      "views": 52430,
+      "views": 52576,
       "published_photos": 1033,
       "total_archive_photos": 1940
     }
@@ -66,7 +66,7 @@
     "is_meme": false,
     "tg_url": "https://t.me/dremin_live/3534",
     "eta_msk": "10:00 МСК",
-    "eta_label": "Завтра в 10:00 МСК",
+    "eta_label": "Сегодня в 10:00 МСК",
     "eta_iso": "2026-12-08T10:00:00+03:00"
   },
   "upcoming_posts": [
@@ -84,7 +84,7 @@
       "is_meme": false,
       "tg_url": "https://t.me/dremin_live/3534",
       "eta_msk": "10:00 МСК",
-      "eta_label": "Завтра в 10:00 МСК",
+      "eta_label": "Сегодня в 10:00 МСК",
       "eta_iso": "2026-12-08T10:00:00+03:00"
     },
     {
@@ -100,7 +100,7 @@
       "is_meme": false,
       "tg_url": "https://t.me/dremin_live/3536",
       "eta_msk": "13:00 МСК",
-      "eta_label": "Завтра в 13:00 МСК",
+      "eta_label": "Сегодня в 13:00 МСК",
       "eta_iso": "2026-12-08T13:00:00+03:00"
     },
     {
@@ -116,7 +116,7 @@
       "is_meme": false,
       "tg_url": "https://t.me/dremin_live/3537",
       "eta_msk": "17:00 МСК",
-      "eta_label": "Завтра в 17:00 МСК",
+      "eta_label": "Сегодня в 17:00 МСК",
       "eta_iso": "2026-12-08T17:00:00+03:00"
     },
     {
@@ -132,7 +132,7 @@
       "is_meme": false,
       "tg_url": "https://t.me/dremin_live/3538",
       "eta_msk": "20:00 МСК",
-      "eta_label": "Завтра в 20:00 МСК",
+      "eta_label": "Сегодня в 20:00 МСК",
       "eta_iso": "2026-12-08T20:00:00+03:00"
     },
     {
@@ -148,7 +148,7 @@
       "is_meme": false,
       "tg_url": "https://t.me/dremin_live/3540",
       "eta_msk": "23:00 МСК",
-      "eta_label": "Завтра в 23:00 МСК",
+      "eta_label": "Сегодня в 23:00 МСК",
       "eta_iso": "2026-12-08T23:00:00+03:00"
     },
     {
@@ -164,7 +164,7 @@
       "is_meme": false,
       "tg_url": "https://t.me/dremin_live/3541",
       "eta_msk": "10:00 МСК",
-      "eta_label": "09.12 в 10:00 МСК",
+      "eta_label": "Завтра в 10:00 МСК",
       "eta_iso": "2026-12-09T10:00:00+03:00"
     },
     {
@@ -180,7 +180,7 @@
       "is_meme": false,
       "tg_url": "https://t.me/dremin_live/3542",
       "eta_msk": "13:00 МСК",
-      "eta_label": "09.12 в 13:00 МСК",
+      "eta_label": "Завтра в 13:00 МСК",
       "eta_iso": "2026-12-09T13:00:00+03:00"
     },
     {
@@ -199,7 +199,7 @@
       "is_meme": false,
       "tg_url": "https://t.me/dremin_live/3544",
       "eta_msk": "17:00 МСК",
-      "eta_label": "09.12 в 17:00 МСК",
+      "eta_label": "Завтра в 17:00 МСК",
       "eta_iso": "2026-12-09T17:00:00+03:00"
     },
     {
@@ -217,7 +217,7 @@
       "is_meme": false,
       "tg_url": "https://t.me/dremin_live/3548",
       "eta_msk": "20:00 МСК",
-      "eta_label": "09.12 в 20:00 МСК",
+      "eta_label": "Завтра в 20:00 МСК",
       "eta_iso": "2026-12-09T20:00:00+03:00"
     },
     {
@@ -236,7 +236,7 @@
       "is_meme": false,
       "tg_url": "https://t.me/dremin_live/3551",
       "eta_msk": "23:00 МСК",
-      "eta_label": "09.12 в 23:00 МСК",
+      "eta_label": "Завтра в 23:00 МСК",
       "eta_iso": "2026-12-09T23:00:00+03:00"
     },
     {
@@ -353,13 +353,13 @@
       "twitter_url": "https://x.com/m_dremin/status/2130037355532960144",
       "tg_url": "https://t.me/dremin_live/3533",
       "metrics": {
-        "likes": 0,
-        "views": 0,
+        "likes": 3,
+        "views": 16,
         "replies": 0,
         "reposts": 0,
         "threads": {
-          "likes": 0,
-          "views": 0,
+          "likes": 3,
+          "views": 16,
           "replies": 0,
           "reposts": 0
         },
@@ -389,13 +389,13 @@
       "twitter_url": "https://x.com/m_dremin/status/2130037276369617106",
       "tg_url": "https://t.me/dremin_live/3532",
       "metrics": {
-        "likes": 0,
-        "views": 0,
+        "likes": 1,
+        "views": 6,
         "replies": 0,
         "reposts": 0,
         "threads": {
-          "likes": 0,
-          "views": 0,
+          "likes": 1,
+          "views": 6,
           "replies": 0,
           "reposts": 0
         },
@@ -428,13 +428,13 @@
       "twitter_url": "https://x.com/m_dremin/status/2130037202055000468",
       "tg_url": "https://t.me/dremin_live/3527",
       "metrics": {
-        "likes": 0,
-        "views": 0,
+        "likes": 2,
+        "views": 48,
         "replies": 0,
         "reposts": 0,
         "threads": {
-          "likes": 0,
-          "views": 0,
+          "likes": 2,
+          "views": 48,
           "replies": 0,
           "reposts": 0
         },
@@ -464,13 +464,13 @@
       "twitter_url": "https://x.com/m_dremin/status/2130037047524225024",
       "tg_url": "https://t.me/dremin_live/3525",
       "metrics": {
-        "likes": 0,
-        "views": 0,
+        "likes": 1,
+        "views": 41,
         "replies": 0,
         "reposts": 0,
         "threads": {
-          "likes": 0,
-          "views": 0,
+          "likes": 1,
+          "views": 41,
           "replies": 0,
           "reposts": 0
         },
@@ -500,13 +500,13 @@
       "twitter_url": "https://x.com/m_dremin/status/2130036957032198189",
       "tg_url": "https://t.me/dremin_live/3524",
       "metrics": {
-        "likes": 0,
-        "views": 0,
+        "likes": 2,
+        "views": 33,
         "replies": 0,
         "reposts": 0,
         "threads": {
-          "likes": 0,
-          "views": 0,
+          "likes": 2,
+          "views": 33,
           "replies": 0,
           "reposts": 0
         },
@@ -612,12 +612,12 @@
       "tg_url": "https://t.me/dremin_live/3517",
       "metrics": {
         "likes": 1,
-        "views": 31,
+        "views": 32,
         "replies": 0,
         "reposts": 0,
         "threads": {
           "likes": 1,
-          "views": 31,
+          "views": 32,
           "replies": 0,
           "reposts": 0
         },
@@ -651,7 +651,7 @@
       "tg_url": "https://t.me/dremin_live/3509",
       "metrics": {
         "likes": 4,
-        "views": 104,
+        "views": 106,
         "replies": 2,
         "reposts": 0,
         "threads": {
@@ -662,7 +662,7 @@
         },
         "twitter": {
           "likes": 4,
-          "views": 97,
+          "views": 99,
           "replies": 2,
           "reposts": 0
         }
@@ -802,7 +802,7 @@
       "tg_url": "https://t.me/dremin_live/3496",
       "metrics": {
         "likes": 2,
-        "views": 69,
+        "views": 71,
         "replies": 2,
         "reposts": 0,
         "threads": {
@@ -813,7 +813,7 @@
         },
         "twitter": {
           "likes": 1,
-          "views": 39,
+          "views": 41,
           "replies": 2,
           "reposts": 0
         }
@@ -841,7 +841,7 @@
       "tg_url": "https://t.me/dremin_live/3490",
       "metrics": {
         "likes": 0,
-        "views": 88,
+        "views": 90,
         "replies": 2,
         "reposts": 0,
         "threads": {
@@ -852,7 +852,7 @@
         },
         "twitter": {
           "likes": 0,
-          "views": 82,
+          "views": 84,
           "replies": 2,
           "reposts": 0
         }
@@ -1105,8 +1105,8 @@
       "id": "archive_poster.yml",
       "name": "Archive Poster (5 постов в день)",
       "schedule": "5 раз в день (10:00, 13:00, 17:00, 20:00, 23:00 МСК)",
-      "description": "Следующая публикация: Завтра в 10:00 МСК",
-      "next_run_msk": "Завтра в 10:00 МСК"
+      "description": "Следующая публикация: Сегодня в 10:00 МСК",
+      "next_run_msk": "Сегодня в 10:00 МСК"
     },
     {
       "id": "crosspost.yml",
