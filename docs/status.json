@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-14T21:46:36.839230+00:00",
-  "updated_at_msk": "00:46 МСК",
+  "updated_at": "2026-12-15T03:08:02.479639+00:00",
+  "updated_at_msk": "06:08 МСК",
   "timezone": "Europe/Moscow (МСК, UTC+3)",
   "is_paused": false,
   "next_publication": {
@@ -18,7 +18,7 @@
   "days_left": 38.6,
   "analytics": {
     "start_date": "2026-10-21",
-    "total_reactions": 3353,
+    "total_reactions": 3352,
     "total_views": 52755,
     "total_growth": 62,
     "threads": {
@@ -27,7 +27,7 @@
       "followers": 1296,
       "baseline": 1235,
       "growth": 61,
-      "likes": 2941,
+      "likes": 2940,
       "replies": 155,
       "reposts": 22,
       "views": 31166
@@ -44,7 +44,7 @@
       "views": 21589
     },
     "totals": {
-      "likes": 3123,
+      "likes": 3122,
       "replies": 205,
       "reposts": 25,
       "views": 52755,
