@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-17T14:01:19.937497+00:00",
-  "updated_at_msk": "17:01 МСК",
+  "updated_at": "2026-12-17T18:41:09.380938+00:00",
+  "updated_at_msk": "21:41 МСК",
   "timezone": "Europe/Moscow (МСК, UTC+3)",
   "is_paused": false,
   "next_publication": {
-    "iso": "2026-12-17T20:00:00+03:00",
-    "time_msk": "20:00 МСК",
-    "full_label": "Сегодня в 20:00 МСК",
-    "short_label": "~20:00 МСК"
+    "iso": "2026-12-17T23:00:00+03:00",
+    "time_msk": "23:00 МСК",
+    "full_label": "Сегодня в 23:00 МСК",
+    "short_label": "~23:00 МСК"
   },
   "published": 298,
   "pending": 184,
@@ -19,7 +19,7 @@
   "analytics": {
     "start_date": "2026-10-21",
     "total_reactions": 3354,
-    "total_views": 53121,
+    "total_views": 53243,
     "total_growth": 61,
     "threads": {
       "username": "dremin",
@@ -30,7 +30,7 @@
       "likes": 2941,
       "replies": 155,
       "reposts": 23,
-      "views": 31532
+      "views": 31654
     },
     "twitter": {
       "username": "m_dremin",
@@ -47,7 +47,7 @@
       "likes": 3123,
       "replies": 205,
       "reposts": 26,
-      "views": 53121,
+      "views": 53243,
       "published_photos": 1101,
       "total_archive_photos": 1940
     }
@@ -67,9 +67,9 @@
     "tags": "#ночь #nightphotography #осень #свет #фотография",
     "is_meme": false,
     "tg_url": "https://t.me/dremin_live/3620",
-    "eta_msk": "20:00 МСК",
-    "eta_label": "Сегодня в 20:00 МСК",
-    "eta_iso": "2026-12-17T20:00:00+03:00"
+    "eta_msk": "23:00 МСК",
+    "eta_label": "Сегодня в 23:00 МСК",
+    "eta_iso": "2026-12-17T23:00:00+03:00"
   },
   "upcoming_posts": [
     {
@@ -87,9 +87,9 @@
       "tags": "#ночь #nightphotography #осень #свет #фотография",
       "is_meme": false,
       "tg_url": "https://t.me/dremin_live/3620",
-      "eta_msk": "20:00 МСК",
-      "eta_label": "Сегодня в 20:00 МСК",
-      "eta_iso": "2026-12-17T20:00:00+03:00"
+      "eta_msk": "23:00 МСК",
+      "eta_label": "Сегодня в 23:00 МСК",
+      "eta_iso": "2026-12-17T23:00:00+03:00"
     },
     {
       "id": 3628,
@@ -104,9 +104,9 @@
       "tags": "#закат #goldenhour #осень #фактура #фотография",
       "is_meme": false,
       "tg_url": "https://t.me/dremin_live/3628",
-      "eta_msk": "23:00 МСК",
-      "eta_label": "Сегодня в 23:00 МСК",
-      "eta_iso": "2026-12-17T23:00:00+03:00"
+      "eta_msk": "10:00 МСК",
+      "eta_label": "Завтра в 10:00 МСК",
+      "eta_iso": "2026-12-18T10:00:00+03:00"
     },
     {
       "id": 3630,
@@ -123,9 +123,9 @@
       "tags": "#портрет #осень #окна #фотография",
       "is_meme": false,
       "tg_url": "https://t.me/dremin_live/3630",
-      "eta_msk": "10:00 МСК",
-      "eta_label": "Завтра в 10:00 МСК",
-      "eta_iso": "2026-12-18T10:00:00+03:00"
+      "eta_msk": "13:00 МСК",
+      "eta_label": "Завтра в 13:00 МСК",
+      "eta_iso": "2026-12-18T13:00:00+03:00"
     },
     {
       "id": 3642,
@@ -142,9 +142,9 @@
       "tags": "#архитектура #осень #утро #форма #кадр #фотография",
       "is_meme": false,
       "tg_url": "https://t.me/dremin_live/3642",
-      "eta_msk": "13:00 МСК",
-      "eta_label": "Завтра в 13:00 МСК",
-      "eta_iso": "2026-12-18T13:00:00+03:00"
+      "eta_msk": "17:00 МСК",
+      "eta_label": "Завтра в 17:00 МСК",
+      "eta_iso": "2026-12-18T17:00:00+03:00"
     },
     {
       "id": 3647,
@@ -159,9 +159,9 @@
       "tags": "#небо #пейзаж #осень #свет #окна #фотография",
       "is_meme": false,
       "tg_url": "https://t.me/dremin_live/3647",
-      "eta_msk": "17:00 МСК",
-      "eta_label": "Завтра в 17:00 МСК",
-      "eta_iso": "2026-12-18T17:00:00+03:00"
+      "eta_msk": "20:00 МСК",
+      "eta_label": "Завтра в 20:00 МСК",
+      "eta_iso": "2026-12-18T20:00:00+03:00"
     },
     {
       "id": 3649,
@@ -178,9 +178,9 @@
       "tags": "#streetphotography #осень #утро #форма #фотография",
       "is_meme": false,
       "tg_url": "https://t.me/dremin_live/3649",
-      "eta_msk": "20:00 МСК",
-      "eta_label": "Завтра в 20:00 МСК",
-      "eta_iso": "2026-12-18T20:00:00+03:00"
+      "eta_msk": "23:00 МСК",
+      "eta_label": "Завтра в 23:00 МСК",
+      "eta_iso": "2026-12-18T23:00:00+03:00"
     },
     {
       "id": 3685,
@@ -195,9 +195,9 @@
       "tags": "#закат #осень #минимализм #фотография",
       "is_meme": false,
       "tg_url": "https://t.me/dremin_live/3685",
-      "eta_msk": "23:00 МСК",
-      "eta_label": "Завтра в 23:00 МСК",
-      "eta_iso": "2026-12-18T23:00:00+03:00"
+      "eta_msk": "10:00 МСК",
+      "eta_label": "19.12 в 10:00 МСК",
+      "eta_iso": "2026-12-19T10:00:00+03:00"
     },
     {
       "id": 3688,
@@ -214,9 +214,9 @@
       "tags": "#архитектура #геометрия #осень #утро #photo #перспектива",
       "is_meme": false,
       "tg_url": "https://t.me/dremin_live/3688",
-      "eta_msk": "10:00 МСК",
-      "eta_label": "19.12 в 10:00 МСК",
-      "eta_iso": "2026-12-19T10:00:00+03:00"
+      "eta_msk": "13:00 МСК",
+      "eta_label": "19.12 в 13:00 МСК",
+      "eta_iso": "2026-12-19T13:00:00+03:00"
     },
     {
       "id": 3697,
@@ -230,9 +230,9 @@
       "tags": "#чб #blackandwhite #осень #тени #фотография",
       "is_meme": false,
       "tg_url": "https://t.me/dremin_live/3697",
-      "eta_msk": "13:00 МСК",
-      "eta_label": "19.12 в 13:00 МСК",
-      "eta_iso": "2026-12-19T13:00:00+03:00"
+      "eta_msk": "17:00 МСК",
+      "eta_label": "19.12 в 17:00 МСК",
+      "eta_iso": "2026-12-19T17:00:00+03:00"
     },
     {
       "id": 3699,
@@ -247,9 +247,9 @@
       "tags": "#ночь #nightphotography #осень #photo #фотография",
       "is_meme": false,
       "tg_url": "https://t.me/dremin_live/3699",
-      "eta_msk": "17:00 МСК",
-      "eta_label": "19.12 в 17:00 МСК",
-      "eta_iso": "2026-12-19T17:00:00+03:00"
+      "eta_msk": "20:00 МСК",
+      "eta_label": "19.12 в 20:00 МСК",
+      "eta_iso": "2026-12-19T20:00:00+03:00"
     },
     {
       "id": 3702,
@@ -263,9 +263,9 @@
       "tags": "#небо #пейзаж #осень #35мм #фотография",
       "is_meme": false,
       "tg_url": "https://t.me/dremin_live/3702",
-      "eta_msk": "20:00 МСК",
-      "eta_label": "19.12 в 20:00 МСК",
-      "eta_iso": "2026-12-19T20:00:00+03:00"
+      "eta_msk": "23:00 МСК",
+      "eta_label": "19.12 в 23:00 МСК",
+      "eta_iso": "2026-12-19T23:00:00+03:00"
     },
     {
       "id": 3706,
@@ -279,9 +279,9 @@
       "tags": "#чб #blackandwhite #осень #35мм #фотография",
       "is_meme": false,
       "tg_url": "https://t.me/dremin_live/3706",
-      "eta_msk": "23:00 МСК",
-      "eta_label": "19.12 в 23:00 МСК",
-      "eta_iso": "2026-12-19T23:00:00+03:00"
+      "eta_msk": "10:00 МСК",
+      "eta_label": "20.12 в 10:00 МСК",
+      "eta_iso": "2026-12-20T10:00:00+03:00"
     },
     {
       "id": 3707,
@@ -297,9 +297,9 @@
       "tags": "#чб #осень #свет #фотография",
       "is_meme": false,
       "tg_url": "https://t.me/dremin_live/3707",
-      "eta_msk": "10:00 МСК",
-      "eta_label": "20.12 в 10:00 МСК",
-      "eta_iso": "2026-12-20T10:00:00+03:00"
+      "eta_msk": "13:00 МСК",
+      "eta_label": "20.12 в 13:00 МСК",
+      "eta_iso": "2026-12-20T13:00:00+03:00"
     },
     {
       "id": 3710,
@@ -316,9 +316,9 @@
       "tags": "#чб #осень #утро #минимализм #фотография",
       "is_meme": false,
       "tg_url": "https://t.me/dremin_live/3710",
-      "eta_msk": "13:00 МСК",
-      "eta_label": "20.12 в 13:00 МСК",
-      "eta_iso": "2026-12-20T13:00:00+03:00"
+      "eta_msk": "17:00 МСК",
+      "eta_label": "20.12 в 17:00 МСК",
+      "eta_iso": "2026-12-20T17:00:00+03:00"
     },
     {
       "id": 3714,
@@ -332,9 +332,9 @@
       "tags": "#чб #blackandwhite #осень #день #everyday #фотография",
       "is_meme": false,
       "tg_url": "https://t.me/dremin_live/3714",
-      "eta_msk": "17:00 МСК",
-      "eta_label": "20.12 в 17:00 МСК",
-      "eta_iso": "2026-12-20T17:00:00+03:00"
+      "eta_msk": "20:00 МСК",
+      "eta_label": "20.12 в 20:00 МСК",
+      "eta_iso": "2026-12-20T20:00:00+03:00"
     }
   ],
   "recent_posts": [
@@ -360,12 +360,12 @@
       "tg_url": "https://t.me/dremin_live/3614",
       "metrics": {
         "likes": 0,
-        "views": 0,
+        "views": 14,
         "replies": 0,
         "reposts": 0,
         "threads": {
           "likes": 0,
-          "views": 0,
+          "views": 14,
           "replies": 0,
           "reposts": 0
         },
@@ -398,12 +398,12 @@
       "tg_url": "https://t.me/dremin_live/3611",
       "metrics": {
         "likes": 0,
-        "views": 0,
+        "views": 17,
         "replies": 0,
         "reposts": 0,
         "threads": {
           "likes": 0,
-          "views": 0,
+          "views": 17,
           "replies": 0,
           "reposts": 0
         },
@@ -437,12 +437,12 @@
       "tg_url": "https://t.me/dremin_live/3601",
       "metrics": {
         "likes": 0,
-        "views": 0,
+        "views": 13,
         "replies": 0,
         "reposts": 0,
         "threads": {
           "likes": 0,
-          "views": 0,
+          "views": 13,
           "replies": 0,
           "reposts": 0
         },
@@ -476,12 +476,12 @@
       "tg_url": "https://t.me/dremin_live/3582",
       "metrics": {
         "likes": 0,
-        "views": 0,
+        "views": 48,
         "replies": 0,
         "reposts": 0,
         "threads": {
           "likes": 0,
-          "views": 0,
+          "views": 48,
           "replies": 0,
           "reposts": 0
         },
@@ -515,12 +515,12 @@
       "tg_url": "https://t.me/dremin_live/3565",
       "metrics": {
         "likes": 1,
-        "views": 166,
+        "views": 186,
         "replies": 0,
         "reposts": 1,
         "threads": {
           "likes": 1,
-          "views": 166,
+          "views": 186,
           "replies": 0,
           "reposts": 1
         },
@@ -554,12 +554,12 @@
       "tg_url": "https://t.me/dremin_live/3561",
       "metrics": {
         "likes": 0,
-        "views": 25,
+        "views": 26,
         "replies": 0,
         "reposts": 0,
         "threads": {
           "likes": 0,
-          "views": 25,
+          "views": 26,
           "replies": 0,
           "reposts": 0
         },
@@ -593,12 +593,12 @@
       "tg_url": "https://t.me/dremin_live/3551",
       "metrics": {
         "likes": 0,
-        "views": 32,
+        "views": 34,
         "replies": 0,
         "reposts": 0,
         "threads": {
           "likes": 0,
-          "views": 32,
+          "views": 34,
           "replies": 0,
           "reposts": 0
         },
@@ -631,12 +631,12 @@
       "tg_url": "https://t.me/dremin_live/3548",
       "metrics": {
         "likes": 0,
-        "views": 131,
+        "views": 138,
         "replies": 0,
         "reposts": 0,
         "threads": {
           "likes": 0,
-          "views": 131,
+          "views": 138,
           "replies": 0,
           "reposts": 0
         },
@@ -1111,8 +1111,8 @@
       "id": "archive_poster.yml",
       "name": "Archive Poster (5 постов в день)",
       "schedule": "5 раз в день (10:00, 13:00, 17:00, 20:00, 23:00 МСК)",
-      "description": "Следующая публикация: Сегодня в 20:00 МСК",
-      "next_run_msk": "Сегодня в 20:00 МСК"
+      "description": "Следующая публикация: Сегодня в 23:00 МСК",
+      "next_run_msk": "Сегодня в 23:00 МСК"
     },
     {
       "id": "crosspost.yml",
