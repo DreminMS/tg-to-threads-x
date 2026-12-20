@@ -1828,7 +1828,9 @@
 
             const tipParts = [];
             if (p.threads_url) tipParts.push(`Threads: ❤️ ${th.likes || 0} · 👁️ ${th.views || 0}`);
-            if (p.twitter_url) tipParts.push(`𝕏: ❤️ ${tw.likes || 0} · 👁️ ${tw.views || 0}`);
+            const missingX = p.twitter_url && tw.fresh !== true && !tw.views && !tw.likes && !tw.replies && !tw.reposts;
+            if (missingX) tipParts.push('𝕏: данные не подтверждены');
+            else if (p.twitter_url) tipParts.push(`𝕏: ❤️ ${tw.likes || 0} · 👁️ ${tw.views || 0}`);
             const tip = tipParts.join(' | ') || 'Реакции к публикации';
 
             const reactionsHtml = `
@@ -1839,6 +1841,7 @@
                 <span class="post-rx-badge rx-views ${views > 0 ? 'has-val' : ''}">
                   👁️ ${views}
                 </span>
+                ${missingX ? '<span class="post-rx-badge">𝕏 · нет данных</span>' : ''}
                 ${replies > 0 ? `
                   <span class="post-rx-badge rx-replies has-val">
                     💬 ${replies}

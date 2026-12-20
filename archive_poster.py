@@ -377,6 +377,15 @@ def check_remote_recent_publication(config: Dict[str, Any], min_minutes: int = 4
     return False
 
 
+def archive_threads_fields(post_id: int, caption: str) -> Dict[str, str]:
+    """Use a native topic for curated photos, leaving the X caption independent."""
+    with open(os.path.join(SCRIPT_DIR, "archive_topics.json"), encoding="utf-8") as f:
+        topic = json.load(f).get(str(post_id))
+    if topic:
+        return {"topic_tag": topic}
+    return {"text": caption} if caption else {}
+
+
 def format_archive_caption(tags: Optional[str], raw_text: Optional[str] = None, post_id: int = 0, post_date: Optional[str] = None) -> str:
     """
     Returns purely the relevant topic hashtags for the post (NO body text/descriptions).
@@ -439,6 +448,7 @@ def publish_next_archive_post(config: Dict[str, Any], dry_run: bool = False, ski
     post_id, post_date, photos_json, tags, raw_text = row
     photos = json.loads(photos_json)
     caption = format_archive_caption(tags, raw_text, post_id, post_date)
+    threads_fields = archive_threads_fields(post_id, caption)
 
     # 3. Atomically claim the post so no concurrent runner can pick it up
     with conn:
@@ -447,10 +457,10 @@ def publish_next_archive_post(config: Dict[str, Any], dry_run: bool = False, ski
             logger.info(f"Post {post_id} is already claimed by another runner. Skipping.")
             return None
 
-    logger.info(f"Publishing archive post {post_id} ({post_date}) with {len(photos)} photos. Caption:\n{caption}")
+    logger.info(f"Publishing archive post {post_id} ({post_date}) with {len(photos)} photos. Threads: {threads_fields}. X caption:\n{caption}")
 
     if dry_run:
-        logger.info(f"[DRY RUN] Would publish post {post_id} with {len(photos)} photos. Caption:\n{caption}")
+        logger.info(f"[DRY RUN] Would publish post {post_id} with {len(photos)} photos. Threads: {threads_fields}. X caption:\n{caption}")
         return post_id
 
     user_id = config["threads_user_id"]
@@ -484,8 +494,7 @@ def publish_next_archive_post(config: Dict[str, Any], dry_run: bool = False, ski
                 "media_type": "CAROUSEL",
                 "children": ",".join(carousel_item_ids)
             }
-            if caption:
-                carousel_data["text"] = caption
+            carousel_data.update(threads_fields)
 
             res = None
             for c_attempt in range(3):
@@ -507,8 +516,7 @@ def publish_next_archive_post(config: Dict[str, Any], dry_run: bool = False, ski
                 "media_type": "IMAGE",
                 "image_url": photos[0]
             }
-            if caption:
-                post_data["text"] = caption
+            post_data.update(threads_fields)
 
             res = threads_api_post(f"{user_id}/threads", post_data, access_token)
             creation_id = res["id"]
@@ -556,6 +564,9 @@ def publish_next_archive_post(config: Dict[str, Any], dry_run: bool = False, ski
                 SET status = 'published', threads_id = ?, twitter_id = ?, tiktok_id = ?, threads_url = ?, tiktok_url = ?, error_message = ?, published_at = CURRENT_TIMESTAMP
                 WHERE post_id = ?
             """, (threads_id, twitter_id, tiktok_id, threads_url, tiktok_url, tw_error, post_id))
+            if "topic_tag" in threads_fields:
+                conn.execute("UPDATE archive_posts SET tags = ? WHERE post_id = ?",
+                             ("#" + threads_fields["topic_tag"], post_id))
 
         logger.info(f"✅ Successfully published post {post_id}! Threads: {threads_id} ({threads_url}), Twitter: {twitter_id}, TikTok: {tiktok_id} ({tiktok_url})")
         return post_id

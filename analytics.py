@@ -128,7 +128,7 @@ def save_twitter_post_metrics(conn, twitter_metrics_map: Dict[str, Dict[str, Any
                 twitter_id = excluded.twitter_id,
                 threads_id = COALESCE(excluded.threads_id, post_metrics.threads_id),
                 twitter_likes = excluded.twitter_likes,
-                twitter_views = excluded.twitter_views,
+                twitter_views = MAX(post_metrics.twitter_views, excluded.twitter_views),
                 twitter_replies = excluded.twitter_replies,
                 twitter_retweets = excluded.twitter_retweets,
                 updated_at = CURRENT_TIMESTAMP
@@ -336,9 +336,9 @@ async def _fetch_twitter_playwright(cookies: Dict[str, str]) -> Dict[str, Any]:
         
         page = await context.new_page()
         try:
-            # Navigate to with_replies so threads and replies are fully loaded
-            await page.goto("https://x.com/m_dremin/with_replies", wait_until="domcontentloaded", timeout=15000)
-            await page.wait_for_timeout(2000)
+            # The posts tab includes original posts without requiring the replies feed.
+            await page.goto("https://x.com/m_dremin", wait_until="domcontentloaded", timeout=15000)
+            await page.wait_for_selector('article[data-testid="tweet"] time', timeout=15000)
             
             # Follower count from profile link
             followers_el = await page.query_selector('a[href*="/verified_followers"], a[href*="/followers"]')
@@ -354,9 +354,9 @@ async def _fetch_twitter_playwright(cookies: Dict[str, str]) -> Dict[str, Any]:
             for scroll_idx in range(20):
                 articles = await page.query_selector_all('article[data-testid="tweet"]')
                 for a in articles:
-                    link_el = await a.query_selector('a[href*="/status/"]')
+                    link_el = await a.query_selector('a[href*="/status/"]:has(time)')
                     href = await link_el.get_attribute('href') if link_el else ''
-                    m = re.search(r'/status/(\d+)', href)
+                    m = re.search(r'(?i)^/m_dremin/status/(\d+)', href)
                     if not m:
                         continue
                     tid = m.group(1)
@@ -372,6 +372,8 @@ async def _fetch_twitter_playwright(cookies: Dict[str, str]) -> Dict[str, Any]:
                         continue
 
                     like_el = await a.query_selector('[data-testid="like"], [data-testid="unlike"]')
+                    if not like_el:
+                        continue
                     like_lbl = await like_el.get_attribute('aria-label') if like_el else ''
                     likes = _parse_metric_number(like_lbl)
                     if likes == 0 and like_el:
@@ -463,14 +465,14 @@ def fetch_twitter_insights(config: Dict[str, Any]) -> Dict[str, Any]:
         except Exception as e:
             logger.warning(f"Playwright Twitter scraping failed: {e}")
 
-    if pw_res and pw_res.get("views", 0) > 0:
-        if pw_res.get("tweets"):
-            try:
-                conn = sqlite3.connect(DB_FILE)
-                save_twitter_post_metrics(conn, pw_res["tweets"])
-            except Exception as e:
-                logger.warning(f"Could not save twitter post metrics: {e}")
+    if pw_res and pw_res.get("tweets"):
+        try:
+            conn = sqlite3.connect(DB_FILE)
+            save_twitter_post_metrics(conn, pw_res["tweets"])
+        except Exception as e:
+            logger.warning(f"Could not save twitter post metrics: {e}")
         return {
+            "observed_ids": list(pw_res["tweets"]),
             "followers": pw_res.get("followers") or last_known["followers"],
             "views": max(pw_res.get("views", 0), last_known["views"]),
             "likes": max(pw_res.get("likes", 0), last_known["likes"]),
@@ -490,15 +492,35 @@ def fetch_tiktok_insights(config: Dict[str, Any]) -> Dict[str, Any]:
         return {"followers": 0, "following": 0, "likes": 0, "views": 0}
 
 
-def get_analytics_summary() -> Dict[str, Any]:
+def get_analytics_summary(observed_tweets=None) -> Dict[str, Any]:
     config = load_config()
     threads_data = fetch_threads_insights(config)
     twitter_data = fetch_twitter_insights(config)
+    if observed_tweets is not None:
+        observed_tweets.update(twitter_data.get("observed_ids", []))
     tiktok_enabled = bool(config.get("tiktok_enabled"))
     tiktok_data = fetch_tiktok_insights(config) if tiktok_enabled else {}
 
     conn = sqlite3.connect(DB_FILE)
     c = conn.cursor()
+
+    # Count each tracked publication once, including posts outside the current feed.
+    init_post_metrics_db(conn)
+    for platform, metrics in (("threads", threads_data), ("twitter", twitter_data)):
+        row = c.execute(f"""
+            WITH published AS (
+                SELECT {platform}_id AS id FROM archive_posts WHERE status = 'published'
+                UNION SELECT {platform}_id FROM processed_posts
+            )
+            SELECT SUM(likes), SUM(views) FROM (
+                SELECT MAX({platform}_likes) AS likes, MAX({platform}_views) AS views
+                FROM post_metrics JOIN published ON {platform}_id = published.id
+                GROUP BY {platform}_id
+            )
+        """).fetchone()
+        for key, value in zip(("likes", "views"), row):
+            if value is not None:
+                metrics[key] = value
 
     # Get baselines
     c.execute("SELECT platform, initial_followers, start_date FROM analytics_baseline")

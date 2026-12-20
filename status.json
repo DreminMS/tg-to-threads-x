@@ -18,8 +18,8 @@
   "days_left": 34.6,
   "analytics": {
     "start_date": "2026-10-21",
-    "total_reactions": 3356,
-    "total_views": 53725,
+    "total_reactions": 3488,
+    "total_views": 58971,
     "total_growth": 60,
     "threads": {
       "username": "dremin",
@@ -27,10 +27,10 @@
       "followers": 1294,
       "baseline": 1235,
       "growth": 59,
-      "likes": 2942,
+      "likes": 2950,
       "replies": 156,
       "reposts": 23,
-      "views": 32136
+      "views": 32221
     },
     "twitter": {
       "username": "m_dremin",
@@ -38,16 +38,16 @@
       "followers": 527,
       "baseline": 526,
       "growth": 1,
-      "likes": 182,
+      "likes": 306,
       "replies": 50,
       "retweets": 3,
-      "views": 21589
+      "views": 26750
     },
     "totals": {
-      "likes": 3124,
+      "likes": 3256,
       "replies": 206,
       "reposts": 26,
-      "views": 53725,
+      "views": 58971,
       "published_photos": 1153,
       "total_archive_photos": 1940
     }
@@ -61,7 +61,7 @@
       "https://dreminms.github.io/tg-to-threads-x/docs/media/archive/3706_0.jpg"
     ],
     "text": "Придумай смешную подпись тред",
-    "tags": "#чб #blackandwhite #осень #35мм #фотография",
+    "tags": "#Dogs",
     "is_meme": false,
     "tg_url": "https://t.me/dremin_live/3706",
     "eta_msk": "13:00 МСК",
@@ -78,7 +78,7 @@
         "https://dreminms.github.io/tg-to-threads-x/docs/media/archive/3706_0.jpg"
       ],
       "text": "Придумай смешную подпись тред",
-      "tags": "#чб #blackandwhite #осень #35мм #фотография",
+      "tags": "#Dogs",
       "is_meme": false,
       "tg_url": "https://t.me/dremin_live/3706",
       "eta_msk": "13:00 МСК",
@@ -96,7 +96,7 @@
         "https://dreminms.github.io/tg-to-threads-x/docs/media/archive/3707_2.jpg"
       ],
       "text": "",
-      "tags": "#чб #осень #свет #фотография",
+      "tags": "#BlackAndWhitePhotography",
       "is_meme": false,
       "tg_url": "https://t.me/dremin_live/3707",
       "eta_msk": "17:00 МСК",
@@ -115,7 +115,7 @@
         "https://dreminms.github.io/tg-to-threads-x/docs/media/archive/3710_3.jpg"
       ],
       "text": "",
-      "tags": "#чб #осень #утро #минимализм #фотография",
+      "tags": "#Photography",
       "is_meme": false,
       "tg_url": "https://t.me/dremin_live/3710",
       "eta_msk": "20:00 МСК",
@@ -131,7 +131,7 @@
         "https://dreminms.github.io/tg-to-threads-x/docs/media/archive/3714_0.jpg"
       ],
       "text": "",
-      "tags": "#чб #blackandwhite #осень #день #everyday #фотография",
+      "tags": "#Minimalism",
       "is_meme": false,
       "tg_url": "https://t.me/dremin_live/3714",
       "eta_msk": "23:00 МСК",
@@ -147,7 +147,7 @@
         "https://dreminms.github.io/tg-to-threads-x/docs/media/archive/3715_0.jpg"
       ],
       "text": "",
-      "tags": "#чб #blackandwhite #осень #утро #атмосфера #свет",
+      "tags": "#Architecture",
       "is_meme": false,
       "tg_url": "https://t.me/dremin_live/3715",
       "eta_msk": "10:00 МСК",
@@ -163,7 +163,7 @@
         "https://dreminms.github.io/tg-to-threads-x/docs/media/archive/3716_0.jpg"
       ],
       "text": "",
-      "tags": "#закат #goldenhour #осень #форма #фотография",
+      "tags": "#StreetPhotography",
       "is_meme": false,
       "tg_url": "https://t.me/dremin_live/3716",
       "eta_msk": "13:00 МСК",
@@ -182,7 +182,7 @@
         "https://dreminms.github.io/tg-to-threads-x/docs/media/archive/3718_3.jpg"
       ],
       "text": "",
-      "tags": "#чб #blackandwhite #осень #утро #тишина #фотография",
+      "tags": "#NightPhotography",
       "is_meme": false,
       "tg_url": "https://t.me/dremin_live/3718",
       "eta_msk": "17:00 МСК",
@@ -201,7 +201,7 @@
         "https://dreminms.github.io/tg-to-threads-x/docs/media/archive/3722_3.jpg"
       ],
       "text": "",
-      "tags": "#чб #blackandwhite #осень #утро #35мм #фотография",
+      "tags": "#Architecture",
       "is_meme": false,
       "tg_url": "https://t.me/dremin_live/3722",
       "eta_msk": "20:00 МСК",
@@ -217,7 +217,7 @@
         "https://dreminms.github.io/tg-to-threads-x/docs/media/archive/3726_0.jpg"
       ],
       "text": "",
-      "tags": "#ночь #осень #окна #фотография",
+      "tags": "#UrbanPhotography",
       "is_meme": false,
       "tg_url": "https://t.me/dremin_live/3726",
       "eta_msk": "23:00 МСК",
@@ -233,7 +233,7 @@
         "https://dreminms.github.io/tg-to-threads-x/docs/media/archive/3727_0.jpg"
       ],
       "text": "",
-      "tags": "#небо #осень #кадр #фотография",
+      "tags": "#UrbanPhotography",
       "is_meme": false,
       "tg_url": "https://t.me/dremin_live/3727",
       "eta_msk": "10:00 МСК",
@@ -250,7 +250,7 @@
         "https://dreminms.github.io/tg-to-threads-x/docs/media/archive/3728_1.jpg"
       ],
       "text": "",
-      "tags": "#streetphotography #город #осень #утро #перспектива #пленка",
+      "tags": "#Architecture",
       "is_meme": false,
       "tg_url": "https://t.me/dremin_live/3728",
       "eta_msk": "13:00 МСК",
@@ -266,7 +266,7 @@
         "https://dreminms.github.io/tg-to-threads-x/docs/media/archive/3730_0.jpg"
       ],
       "text": "",
-      "tags": "#streetphotography #осень #утро #фактура #street #фотография",
+      "tags": "#Architecture",
       "is_meme": false,
       "tg_url": "https://t.me/dremin_live/3730",
       "eta_msk": "17:00 МСК",
@@ -283,7 +283,7 @@
         "https://dreminms.github.io/tg-to-threads-x/docs/media/archive/3731_1.jpg"
       ],
       "text": "",
-      "tags": "#закат #goldenhour #осень #двор #фотография",
+      "tags": "#Minimalism",
       "is_meme": false,
       "tg_url": "https://t.me/dremin_live/3731",
       "eta_msk": "20:00 МСК",
@@ -302,7 +302,7 @@
         "https://dreminms.github.io/tg-to-threads-x/docs/media/archive/3733_3.jpg"
       ],
       "text": "",
-      "tags": "#ночь #nightphotography #осень #тишина #фотография",
+      "tags": "#Astrophotography",
       "is_meme": false,
       "tg_url": "https://t.me/dremin_live/3733",
       "eta_msk": "23:00 МСК",
@@ -321,7 +321,7 @@
         "https://dreminms.github.io/tg-to-threads-x/docs/media/archive/3739_3.jpg"
       ],
       "text": "",
-      "tags": "#портрет #люди #осень #отражение #everyday #фотография",
+      "tags": "#LandscapePhotography",
       "is_meme": false,
       "tg_url": "https://t.me/dremin_live/3739",
       "eta_msk": "10:00 МСК",

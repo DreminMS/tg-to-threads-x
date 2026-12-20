@@ -129,6 +129,8 @@ def update_status_json():
 
     slots = compute_schedule_slots(last_pub, max(len(upcoming_rows), 1))
 
+    with open(os.path.join(SCRIPT_DIR, "archive_topics.json"), encoding="utf-8") as f:
+        topics = json.load(f)
     upcoming_posts = []
     for idx, r in enumerate(upcoming_rows):
         photos = json.loads(r[2]) if r[2] else []
@@ -140,7 +142,7 @@ def update_status_json():
             "photos_count": len(photos),
             "photos": photos[:4],  # first 4 photos for gallery preview
             "text": (r[3] or "").strip(),
-            "tags": (r[5] or "").strip(),
+            "tags": "#" + topics[str(r[0])] if str(r[0]) in topics else (r[5] or "").strip(),
             "is_meme": bool(r[4]),
             "tg_url": f"https://t.me/dremin_live/{r[0]}",
             "eta_msk": slot["time_msk"] if slot else "",
@@ -157,9 +159,10 @@ def update_status_json():
     except Exception:
         pass
 
+    observed_tweets = set()
     try:
         from analytics import get_analytics_summary, get_recent_posts_metrics
-        analytics_data = get_analytics_summary()
+        analytics_data = get_analytics_summary(observed_tweets)
     except Exception as e:
         analytics_data = {}
 
@@ -188,6 +191,8 @@ def update_status_json():
             "threads": {"likes": 0, "views": 0, "replies": 0, "reposts": 0},
             "twitter": {"likes": 0, "views": 0, "replies": 0, "reposts": 0}
         })
+        if r[2]:
+            post_m["twitter"]["fresh"] = str(r[2]) in observed_tweets
         recent.append({
             "post_id": pid,
             "threads_id": r[1],
