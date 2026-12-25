@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-24T21:48:08.628815+00:00",
-  "updated_at_msk": "00:48 МСК",
+  "updated_at": "2026-12-25T01:15:27.888448+00:00",
+  "updated_at_msk": "04:15 МСК",
   "timezone": "Europe/Moscow (МСК, UTC+3)",
   "is_paused": false,
   "next_publication": {
@@ -19,7 +19,7 @@
   "analytics": {
     "start_date": "2026-10-21",
     "total_reactions": 3605,
-    "total_views": 59354,
+    "total_views": 59360,
     "total_growth": 65,
     "threads": {
       "username": "dremin",
@@ -30,7 +30,7 @@
       "likes": 2949,
       "replies": 156,
       "reposts": 23,
-      "views": 32604
+      "views": 32610
     },
     "twitter": {
       "username": "m_dremin",
@@ -47,7 +47,7 @@
       "likes": 3369,
       "replies": 206,
       "reposts": 30,
-      "views": 59354,
+      "views": 59360,
       "published_photos": 1244,
       "total_archive_photos": 1940
     }
@@ -353,12 +353,12 @@
       "tg_url": "https://t.me/dremin_live/3817",
       "metrics": {
         "likes": 0,
-        "views": 5,
+        "views": 7,
         "replies": 0,
         "reposts": 0,
         "threads": {
           "likes": 0,
-          "views": 5,
+          "views": 7,
           "replies": 0,
           "reposts": 0
         },
@@ -390,12 +390,12 @@
       "tg_url": "https://t.me/dremin_live/3815",
       "metrics": {
         "likes": 0,
-        "views": 38,
+        "views": 40,
         "replies": 0,
         "reposts": 0,
         "threads": {
           "likes": 0,
-          "views": 38,
+          "views": 40,
           "replies": 0,
           "reposts": 0
         },
@@ -465,12 +465,12 @@
       "tg_url": "https://t.me/dremin_live/3810",
       "metrics": {
         "likes": 1,
-        "views": 22,
+        "views": 23,
         "replies": 0,
         "reposts": 0,
         "threads": {
           "likes": 1,
-          "views": 22,
+          "views": 23,
           "replies": 0,
           "reposts": 0
         },
@@ -501,12 +501,12 @@
       "tg_url": "https://t.me/dremin_live/3809",
       "metrics": {
         "likes": 0,
-        "views": 3,
+        "views": 4,
         "replies": 0,
         "reposts": 0,
         "threads": {
           "likes": 0,
-          "views": 3,
+          "views": 4,
           "replies": 0,
           "reposts": 0
         },
