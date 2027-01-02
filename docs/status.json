@@ -1,6 +1,6 @@
 {
-  "updated_at": "2027-01-02T00:08:23.310935+00:00",
-  "updated_at_msk": "03:08 МСК",
+  "updated_at": "2027-01-02T05:57:40.093618+00:00",
+  "updated_at_msk": "08:57 МСК",
   "timezone": "Europe/Moscow (МСК, UTC+3)",
   "is_paused": false,
   "next_publication": {
@@ -19,7 +19,7 @@
   "analytics": {
     "start_date": "2026-10-21",
     "total_reactions": 3719,
-    "total_views": 60148,
+    "total_views": 60150,
     "total_growth": 66,
     "threads": {
       "username": "dremin",
@@ -30,7 +30,7 @@
       "likes": 3063,
       "replies": 156,
       "reposts": 23,
-      "views": 33398
+      "views": 33400
     },
     "twitter": {
       "username": "m_dremin",
@@ -47,7 +47,7 @@
       "likes": 3483,
       "replies": 206,
       "reposts": 30,
-      "views": 60148,
+      "views": 60150,
       "published_photos": 1411,
       "total_archive_photos": 1940
     }
@@ -508,12 +508,12 @@
       "tg_url": "https://t.me/dremin_live/3983",
       "metrics": {
         "likes": 0,
-        "views": 5,
+        "views": 7,
         "replies": 0,
         "reposts": 0,
         "threads": {
           "likes": 0,
-          "views": 5,
+          "views": 7,
           "replies": 0,
           "reposts": 0
         },
